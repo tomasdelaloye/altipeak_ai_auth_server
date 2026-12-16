@@ -1,0 +1,5 @@
+altipeak-ai-auth @ git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@main
+fastapi>=0.141.1,<1
+pydantic>=2.14,<3
+starlette>=1.10.0,<2
+uvicorn>=0.54.0,<1
