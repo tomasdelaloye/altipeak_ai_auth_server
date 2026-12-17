@@ -189,7 +189,7 @@ class AuthServer:
         #
         # Statics
         #
-        self.web_app.mount("/static", StaticFiles(directory="static"), name="static")
+        # self.web_app.mount("/static", StaticFiles(directory="static"), name="static")
 
     @asynccontextmanager
     async def lifespan(self, _: Starlette):
