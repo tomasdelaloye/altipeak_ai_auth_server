@@ -20,5 +20,8 @@ Issues = "https://github.com/tomasdelaloye/altipeak_ai_auth_server/issues"
 [project.optional-dependencies]
 dev = ["pytest", "ruff", "build", "twine"]
 
+[tool.setuptools.package-data]
+altipeak_ai_auth_server = ["templates/**/*"]
+
 [tool.setuptools.dynamic]
 dependencies = { file = ["requirements.txt"] }
